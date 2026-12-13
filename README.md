@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Pushpa Byahut 👋
 
-<!--
-**Pushpabyahut/Pushpabyahut** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- I am a Diploma CSE Student.
+- I am learning Python and Django.
+- Interested in Software Development.
+- Building web development projects.
 
-Here are some ideas to get you started:
+## My Skills
+- Python
+- Django
+- HTML
+- CSS
+- DBMS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Projects
+- File Tracking System
+- Smart Job Skill Matching
+
+## Career Goal
+Aspiring Software Developer.
+
+Thanks for visiting my profile!
